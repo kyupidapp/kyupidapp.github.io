@@ -66,6 +66,10 @@ a:hover {
   flex-wrap: wrap;
 }
 
+.site-header .nav-inner > a:hover {
+  text-decoration: none;
+}
+
 .brand-lockup {
   display: flex;
   flex-direction: column;
@@ -522,6 +526,11 @@ a:hover {
 .faq-section {
   padding: 72px 0;
   border-top: 1px solid var(--border-subtle);
+}
+
+.faq-section--standalone {
+  border-top: none;
+  padding: 64px 0 88px;
 }
 
 .faq-split-layout {
